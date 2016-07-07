@@ -1,3 +1,7 @@
+**中國禪宗人名索引**
+
+***
+
 Welcome to the Chan-Masters wiki!
 
 # Introduction
