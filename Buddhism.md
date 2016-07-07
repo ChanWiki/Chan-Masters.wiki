@@ -18,12 +18,12 @@ Buddhists number between an estimated 488 million[5] and 535 million, making it 
 
 Life of the Buddha
 ------------------
-I get 10 times more traffic from [Google][1] than from [Yahoo][2] or [MSN][3].
+I get 10 times more traffic from [Google](#1) than from [Yahoo](#2) or [MSN](#3).
 
 Reference
 ------------------
-1: http://google.com/        "Google"
+#1: http://google.com/        "Google"
 
-2: http://search.yahoo.com/  "Yahoo Search"
+#2: http://search.yahoo.com/  "Yahoo Search"
 
-3: http://search.msn.com/    "MSN Search"
+#3: http://search.msn.com/    "MSN Search"
