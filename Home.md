@@ -1,9 +1,10 @@
 Welcome to the Chan-Masters wiki!
 
 # Introduction
-En ... I only know two half Chan masters: [[Baobao]] and [[Kappa]]. Can they add up to one ?
+Here is the online bibliographic resource for persons in Chinese [[Chan]] lineage. This site is dedicated to the preservation and organization of Chinese literature of Chan tradition . 
 
-What is [[Chan]]? What is [[Buddhism]] ?
+This site is developped by [[xywucitiz]],[[Baobao]] and [[Kappa]]. 
+
 
 # List
 * [[Baobao]] : Male
