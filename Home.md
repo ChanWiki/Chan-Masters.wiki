@@ -1,1 +1,3 @@
-Welcome to the Masters wiki!
+# Introduction
+
+# List of Chan Masters
