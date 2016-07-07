@@ -1,11 +1,15 @@
-**中國禪宗歷史人名索引**
+# **中國禪宗歷史人物索引**
 
-***
-本站點提供在中國禪宗史籍中出現的人名索引。
+本站點提供在中國禪宗史籍中出現的禪宗人物
 
-Welcome to the Chan-Masters wiki!
+|
+|---
+| 人名 | 法脈 | 年代 | 典故 |
 
-# 按法脈
+|
+|---
+| 国籍 | 身份 | 宗派 | 传记 | 公案 |
+
 ## [[印度祖師]]
 ## 漢地[[初祖]]到[[六祖]]
 ## [[臨濟]]
@@ -13,19 +17,3 @@ Welcome to the Chan-Masters wiki!
 ## [[曹洞]]
 ## [[雲門]]
 ## [[法眼]]
-
-# 按人名拼音
-## [[a]]
-## [[b]]
-
-
-# 按典故
-
-Here is the online bibliographic resource for persons in Chinese [[Chan]] lineage. This site is dedicated to the preservation and organization of Chinese literature of Chan tradition . 
-
-This site is developped by [[xywucitiz]],[[Baobao]] and [[Kappa]]. 
-
-# List
-* [[Baobao]] : Male
-* [[Kappa]]  : Female
-* [[xywucitiz]] : this guy just play by himself to test the system
