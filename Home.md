@@ -12,6 +12,7 @@ Welcome to the Chan-Masters wiki!
 ## [[溈仰]]
 ## [[曹洞]]
 ## [[雲門]]
+## [[法眼]]
 
 # 按人名拼音
 ## [[a]]
