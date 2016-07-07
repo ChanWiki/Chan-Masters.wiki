@@ -112,3 +112,58 @@ While the Noble Eightfold Path is best-known in the west, a wide variety of prac
 An important guiding principle of Buddhist practice is the [[Middle Way]] (''madhyamapratipad''). It was a part of Buddha's first sermon, where he presented the [[Noble Eightfold Path]] that was a 'middle way' between the extremes of asceticism and hedonistic sense pleasures.{{sfn|Harvey|2013|pp=23, 81}}{{Sfn|Keown|1996|pp=24, 59}} In Buddhism, states Harvey, the doctrine of "dependent arising" (conditioned arising, ''pratītyasamutpāda'') to explain rebirth is viewed as the 'middle way' between the doctrines that a being has a "permanent soul" involved in rebirth (eternalism) and "death is final and there is no rebirth" (annihilationism).{{Sfn|Harvey|2013|p=72}}{{Sfn|Buswell|Lopez|2003|p=49, ''antagrahadrsti''}}
 
 ====Theravada====
+=====Noble Eightfold Path=====
+{{Main article|Noble Eightfold Path|Buddhist Paths to liberation}}
+
+The [[Noble Eightfold Path]], or "Eightfold Path of the Noble Ones", consists of a set of eight interconnected factors or conditions, that when developed together, lead to the cessation of [[dukkha]].{{sfn|Ajahn Sucitto|2010|p=87-88}} These eight factors are: Right View (or Right Understanding), Right Intention (or Right Thought), Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.
+
+This Eightfold Path is the fourth of the Buddha's [[Four Noble Truths]], and asserts the path to the cessation of ''dukkha'' (suffering, pain, unsatisfactoriness).{{Sfn|Gethin|1998|pp=81-83}}{{sfn|Anderson|2013|pp=64-65}} The path teaches that the way of the enlightened ones which stopped their craving, clinging and [[karma|karmic]] accumulations, and thus ended their endless cycles of rebirth and suffering.{{Sfn|Harvey|2016|pp=253–255 }}{{Sfn|Bhikkhu Bodhi|2010|pp=1-13}}{{Sfn|Williams|Tribe|Wynne|2012|p=52}}
+
+The Noble Eightfold Path is grouped into [[Three disciplines of Buddhism|three basic divisions]], as follows:{{Sfn|Vetter|1988|pp=12-13}}{{Sfn|Harvey|2013|pp=83-85}}{{Sfn|Bhikkhu Bodhi|2010|pp=47-48}}
+
+{|class="wikitable"
+|-
+! Division
+! Eightfold factor
+! ''Sanskrit, Pali''
+! Description
+|- style="background:#cff;"
+|rowspan="2"|Wisdom<br />(Sanskrit: ''[[Wisdom in Buddhism|prajñā]]'',<br />Pāli: ''paññā'')
+|1. Right view
+|''samyag dṛṣṭi,<br />sammā ditthi''
+|the belief that there is an afterlife and not everything ends with death, that Buddha taught and followed a successful path to nirvana;{{Sfn|Vetter|1988|pp=12-13}} According to Peter Harvey, the right view is held in Buddhism as a belief in the Buddhist principles of [[karma]] and [[Rebirth (Buddhism)|rebirth]], and the importance of the [[Four Noble Truths]] and the True Realities.{{Sfn|Harvey|2013|pp=83-84}}
+|- style="background:#cff;"
+|2. Right resolve
+|''samyag saṃkalpa,<br />sammā sankappa''
+|the giving up home and adopting the life of a religious mendicant in order to follow the path;{{Sfn|Vetter|1988|pp=12-13}} this concept, states Harvey, aims at peaceful renunciation, into an environment of non-sensuality, non-ill-will (to lovingkindness), away from cruelty (to compassion).{{Sfn|Harvey|2013|pp=83-84}}
+|- style="background:#cfc;"
+|rowspan="3"|Moral virtues{{Sfn|Harvey|2013|pp=83-85}}<br />(Sanskrit: ''[[śīla]]'',<br />Pāli: ''sīla'')
+|3. Right speech
+|''samyag vāc,<br />sammā vāca''
+|no lying, no rude speech, no telling one person what another says about him, speaking that which leads to salvation;{{Sfn|Vetter|1988|pp=12-13}}
+|- style="background:#cfc;" 
+|4. Right action
+|''samyag karman,<br />sammā kammanta''
+|no killing or injurying, no taking what is not given; no sexual acts in monastic pursuit,{{Sfn|Vetter|1988|pp=12-13}} for lay Buddhists no sensual misconduct such as sexual involvement with someone married, or with an unmarried woman protected by her parents or relatives.<ref name="Emmanuel2015p440">{{cite book|author=Christopher Gowans |editor=Steven M. Emmanuel|title=A Companion to Buddhist Philosophy |url=http://books.google.com/books?id=P_lmCgAAQBAJ |year=2015|publisher=John Wiley & Sons |isbn=978-1-119-14466-3|pages=440 }}</ref><ref>{{cite book|author=Andrew Powell |title=Living Buddhism|url=http://books.google.com/books?id=6XO-qSUMphgC |year=1989|publisher=University of California Press |isbn=978-0-520-20410-2 |page=24}}</ref><ref>{{cite book|author=David L. Weddle |title=Miracles: Wonder and Meaning in World Religions |url=http://books.google.com/books?id=lS8tcx-VE40C |year=2010|publisher=New York University Press |isbn=978-0-8147-9483-8 |pages=118 }}</ref>
+|- style="background:#cfc;" 
+|5. Right livelihood
+|''samyag ājīvana,<br />sammā ājīva''
+|For monks, beg to feed, only possessing what is essential to sustain life.{{Sfn|Vetter|1988|p=12}} For lay Buddhists, the canonical texts state right livelihood as abstaining from wrong livelihood, explained as not becoming a source or means of suffering to sentient beings by cheating them, or harming or killing them in any way.{{Sfn|Harvey|2013|pp=83, 273-274}}<ref>{{cite book|author=Martine Batchelor|title=The Spirit of the Buddha|url=http://books.google.com/books?id=fL3mykqlOJcC&pg=PT59 |year=2014|publisher=Yale University Press|isbn=978-0-300-17500-4 |pages=59 }}; Quote: These five trades, O monks, should not be taken up by a lay follower: trading with weapons, trading in living beings, trading in meat, trading in intoxicants, trading in poison."</ref>
+|- style="background:#fc9;"
+|rowspan="3"|Meditation{{Sfn|Harvey|2013|pp=83-85}}<br />(Sanskrit and Pāli: ''[[samādhi]]'')
+|6. Right effort
+|''samyag vyāyāma,<br />sammā vāyāma''
+|guard against sensual thoughts; this concept, states Harvey, aims at preventing unwholesome states that disrupt meditation.{{Sfn|Harvey|2013|p=83}}
+|- style="background:#fc9;"
+|7. Right mindfulness
+|''samyag smṛti,<br />sammā sati''
+|never be absent minded, conscious of what one is doing; this, states Harvey, encourages the mindfulness about impermanence of body, feeling and mind, as well as to experience the five [[skandha]]s, the five hindrances, the four True Realities and seven factors of awakening.{{Sfn|Harvey|2013|p=83}}
+|- style="background:#fc9;"
+|8. Right concentration
+|''samyag samādhi,<br />sammā samādhi''
+|Correct meditation or concentration, explained as the four jhānas.{{Sfn|Vetter|1988|pp=12-13}}<ref name=bucknellkangp12>{{cite book|author1=Roderick Bucknell |author2=Chris Kang |title=The Meditative Way: Readings in the Theory and Practice of Buddhist Meditation |url=http://books.google.com/books?id=LSaOAQAAQBAJ |year=2013|publisher=Routledge |isbn=978-1-136-80408-3 |pages=12–13 }}</ref>
+|}
+
+====Mahayana====
+
+=====Six paramitas=====
