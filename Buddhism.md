@@ -22,8 +22,6 @@ I get 10 times more traffic from [Google](#1) than from [Yahoo](#2) or [MSN](#3)
 
 Reference
 ------------------
-#1: http://google.com/        "Google"
-
-#2: http://search.yahoo.com/  "Yahoo Search"
-
-#3: http://search.msn.com/    "MSN Search"
+<a name="1"></a>: http://google.com/        "Google"
+<a name="2"></a>: http://search.yahoo.com/  "Yahoo Search"
+<a name="3"></a>: http://search.msn.com/    "MSN Search"
