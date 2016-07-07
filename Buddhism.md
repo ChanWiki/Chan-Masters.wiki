@@ -19,20 +19,60 @@ Life of the Buddha
 ------------------
 I get 10 times more traffic from [Google](#1) than from [Yahoo](#2) or [MSN](#3).
 
+Buddhism is an Indian religion attributed to the teachings of Buddha.
+The details of Buddha's life are mentioned in many early Buddhist texts
+but are inconsistent, his social background and life details are
+difficult to prove, the precise dates uncertain.
 
+The evidence of the early texts suggests that he was born as Siddhartha
+Gautama in Kapilavatthu, a town in the plains region of modern
+Nepal-India border, and that he spent his life in what is now modern
+[Bihar](Bihar "wikilink") and [Uttar Pradesh](Uttar_Pradesh "wikilink").
+Some hagiographic legends state that his father was a king named
+Suddhodana, his mother queen Maya, and he was born in Lumbini
+gardens.[^6] However, scholars such as Richard Gombrich consider this a
+dubious claim because a combination of evidence suggests he was born in
+the *Shakyas* community – one that later gave him the title
+*Shakyamuni*, and the *Shakya* community was governed by a small
+oligarchy or republic-like council where there were no ranks but where
+seniority mattered instead. Some of the stories about Buddha, his life,
+his teachings, and claims about the society he grew up in may have been
+invented and interpolated at a later time into the Buddhist texts.[^7]
 
+Early Buddhist canonical texts and early biographies of Buddha state
+that Gautama studied under [Vedic](Vedas "wikilink") teachers, such as
+Alara Kalama (Sanskrit: Arada Kalama) and Uddaka Ramaputta (Sanskrit:
+Udraka Ramaputra), learning meditation and ancient philosophies,
+particularly the concept of "nothingness, emptiness" from former, and
+"what is neither seen nor unseen" from latter.[^8][^9]
 
+Buddha was moved by the innate suffering of humanity. He meditated on
+this alone for an extended period of time, in various ways including
+[asceticism](asceticism "wikilink"), on the nature of suffering and
+means to overcome suffering. He famously sat in
+[meditation](meditation "wikilink") under a *[Ficus
+religiosa](Ficus_religiosa "wikilink")* tree now called the [Bodhi
+Tree](Bodhi_Tree "wikilink") in the town of [Bodh
+Gaya](Bodh_Gaya "wikilink") in Gangetic plains region of South Asia. He
+reached [enlightenment](Bodhi "wikilink"), discovering what Buddhists
+call the [Middle Way](Middle_Way "wikilink") (Skt. *madhyama-pratipad*),
+a path of spiritual practice to end suffering
+(*[dukkha](dukkha "wikilink")*) from rebirths in
+[Sa?sara](Sa?sara "wikilink").[^10] As an [enlightened
+being](Buddhahood#Samyaksambuddha "wikilink") (Skt. **), he attracted
+followers and founded a *[Sangha](Sangha_(Buddhism) "wikilink")*
+(monastic order). Now, as the Buddha, he spent the rest of his life
+teaching the [Dharma](Dharma "wikilink") he had discovered, and died at
+the age of 80 in [Kushinagar](Kushinagar "wikilink"), India.
 
-
-
-
-
-
-
-
-
-
-
+Buddha's teachings were propagated by his followers, which in the last
+centuries of the 1st millennium BCE became over 18 Buddhist sub-schools
+of thought, each with its own [basket of texts](Tripi?aka "wikilink")
+containing different interpretations and authentic teachings of the
+Buddha;[^11][^12] these over time evolved into many traditions of which
+the more well known and widespread in the modern era are
+[Theravada](Theravada "wikilink"), [Mahayana](Mahayana "wikilink") and
+[Vajrayana](Vajrayana "wikilink") Buddhism.[^13]
 
 Reference
 ------------------
