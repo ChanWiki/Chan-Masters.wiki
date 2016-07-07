@@ -1,8 +1,10 @@
 **Buddhism** is a [religion](religion "wikilink") and [dharma](dharma "wikilink") that encompasses a variety of [traditions](tradition "wikilink"), [beliefs](belief "wikilink") and [spiritual practices](spiritual_practice "wikilink") largely based on [teachings](Original_Teachings_of_the_Buddha "wikilink") attributed to [the Buddha](Gautama_Buddha "wikilink"). Buddhism originated in India, from where it spread through much of Asia, whereafter it [declined in India](Decline_of_Buddhism_in_India "wikilink") during the middle ages. Two major extant branches of Buddhism are generally recognized by scholars: [Theravada](Theravada "wikilink") ([Pali](Pali "wikilink"): "The School of the Elders") and [Mahayana](Mahayana "wikilink") ([Sanskrit](Sanskrit "wikilink"): "The Great Vehicle").
 
-![Standing Buddha statue at the Tokyo National Museum] (http://ext.fmkorea.com/files/attach/images/4330072/715/937/060/2ad84fb084bdda108a80dc27435b30da.jpg)
-
-_Standing Buddha statue at the Tokyo National Museum. One of the earliest known representations of the Buddha, 1st–2nd century CE._
+--------------------------------------------------
+| ![Standing Buddha statue at the Tokyo National Museum] (http://ext.fmkorea.com/files/attach/images/4330072/715/937/060/2ad84fb084bdda108a80dc27435b30da.jpg)|
+--------------------------------------------------
+|_Standing Buddha statue at the Tokyo National Museum. One of the earliest known representations of the Buddha, 1st–2nd century CE._|
+--------------------------------------------------
 
 [Buddhist schools](Schools_of_Buddhism "wikilink") vary on the exact nature of the path to liberation, the importance and [canonicity of various teachings and scriptures](Buddhist_texts "wikilink"), and especially their respective practices. Practices of Buddhism include [Refuge](Refuge_(Buddhism) "wikilink"), [Samatha](Samatha "wikilink"), [Vipassana](Vipassana "wikilink"), the Mahayana practice of [Bodhicitta](Bodhicitta "wikilink") and the Vajrayana practices of [Generation stage](Generation_stage "wikilink") and [Completion stage](Completion_stage "wikilink").
 
