@@ -2,7 +2,7 @@
 
 ![Standing Buddha statue at the Tokyo National Museum] (http://ext.fmkorea.com/files/attach/images/4330072/715/937/060/2ad84fb084bdda108a80dc27435b30da.jpg)
 
-Standing Buddha statue at the Tokyo National Museum. One of the earliest known representations of the Buddha, 1st–2nd century CE.
+_Standing Buddha statue at the Tokyo National Museum. One of the earliest known representations of the Buddha, 1st–2nd century CE._
 
 [Buddhist schools](Schools_of_Buddhism "wikilink") vary on the exact nature of the path to liberation, the importance and [canonicity of various teachings and scriptures](Buddhist_texts "wikilink"), and especially their respective practices. Practices of Buddhism include [Refuge](Refuge_(Buddhism) "wikilink"), [Samatha](Samatha "wikilink"), [Vipassana](Vipassana "wikilink"), the Mahayana practice of [Bodhicitta](Bodhicitta "wikilink") and the Vajrayana practices of [Generation stage](Generation_stage "wikilink") and [Completion stage](Completion_stage "wikilink").
 
