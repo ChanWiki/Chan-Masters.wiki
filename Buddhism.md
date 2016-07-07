@@ -1,6 +1,5 @@
 **Buddhism** is a [religion](religion "wikilink") and [dharma](dharma "wikilink") that encompasses a variety of [traditions](tradition "wikilink"), [beliefs](belief "wikilink") and [spiritual practices](spiritual_practice "wikilink") largely based on [teachings](Original_Teachings_of_the_Buddha "wikilink") attributed to [the Buddha](Gautama_Buddha "wikilink"). Buddhism originated in India, from where it spread through much of Asia, whereafter it [declined in India](Decline_of_Buddhism_in_India "wikilink") during the middle ages. Two major extant branches of Buddhism are generally recognized by scholars: [Theravada](Theravada "wikilink") ([Pali](Pali "wikilink"): "The School of the Elders") and [Mahayana](Mahayana "wikilink") ([Sanskrit](Sanskrit "wikilink"): "The Great Vehicle").
 
-
 | ![alt text] (http://ext.fmkorea.com/files/attach/images/4330072/715/937/060/2ad84fb084bdda108a80dc27435b30da.jpg)
 |:---:
 | _Standing Buddha statue at the Tokyo National Museum. One of the earliest known representations of the Buddha, 1st–2nd century CE._|
@@ -22,6 +21,6 @@ I get 10 times more traffic from [Google](#1) than from [Yahoo](#2) or [MSN](#3)
 
 Reference
 ------------------
-<a name="1"></a>: http://google.com/        "Google"
-<a name="2"></a>: http://search.yahoo.com/  "Yahoo Search"
-<a name="3"></a>: http://search.msn.com/    "MSN Search"
+<a name="1"></a>1: http://google.com/        "Google"<br>
+<a name="2"></a>2: http://search.yahoo.com/  "Yahoo Search"<br>
+<a name="3"></a>3: http://search.msn.com/    "MSN Search"<br>
