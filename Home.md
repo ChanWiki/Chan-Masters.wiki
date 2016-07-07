@@ -5,6 +5,5 @@ Welcome to the Chan-Masters wiki!
 En ... I only know two half Chan masters: [[Baobao]] and [[Kappa]]. Can they add up to one ?
 
 # List
-
 [[Baobao]] : Male
 [[Kappa]]  : Female
