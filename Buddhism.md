@@ -11,61 +11,26 @@ In Theravada the ultimate goal is the attainment of the sublime state of [nirvan
 
 Mahayana, which includes the traditions of [Pure Land](Pure_Land_Buddhism "wikilink"), [Zen](Zen "wikilink"), [Nichiren
 Buddhism](Nichiren_Buddhism "wikilink"), [Shingon](Shingon_Buddhism "wikilink") and [Tiantai](Tiantai "wikilink")
-([Tendai](Tendai "wikilink")), is found throughout [East Asia](East_Asian_Buddhism "wikilink"). Rather than Nirvana, Mahayana instead aspires to [Buddhahood](Buddhahood "wikilink") via the [bodhisattva](bodhisattva "wikilink") path, a state wherein one remains in the cycle of rebirth to help other beings reach awakening. [Vajrayana](Vajrayana "wikilink"), a body of teachings attributed to [Indian siddhas](mahasiddha "wikilink"), may be viewed as a third branch or merely a part of Mahayana. [Tibetan Buddhism](Tibetan_Buddhism "wikilink"), which preserves the Vajrayana teachings of eighth century India,[\[1\]](#1) is practiced in regions surrounding the [Himalayas](Himalayas "wikilink"), [Mongolia](#2) and [Kalmykia](#3) Tibetan Buddhism aspires to Buddhahood or [rainbow body](#4)
+([Tendai](Tendai "wikilink")), is found throughout [East Asia](East_Asian_Buddhism "wikilink"). Rather than Nirvana, Mahayana instead aspires to [Buddhahood](Buddhahood "wikilink") via the [bodhisattva](bodhisattva "wikilink") path, a state wherein one remains in the cycle of rebirth to help other beings reach awakening. [Vajrayana](Vajrayana "wikilink"), a body of teachings attributed to [Indian siddhas](mahasiddha "wikilink"), may be viewed as a third branch or merely a part of Mahayana. [Tibetan Buddhism](Tibetan_Buddhism "wikilink"), which preserves the Vajrayana teachings of eighth century India,<sup>[\[1\]](#1)</sup> is practiced in regions surrounding the [Himalayas](Himalayas "wikilink"), [Mongolia](#2) and [Kalmykia](#3) Tibetan Buddhism aspires to Buddhahood or [rainbow body](#4)
 
-Buddhists number between an estimated 488 million [5](#5) and 535 million, making it one of the world's [major religions].
+Buddhists number between an estimated 488 million <sup>[\[5\]](#5)</sup> and 535 million, making it one of the world's [major religions].
 
 Life of the Buddha
 ------------------
 Buddhism is an Indian religion attributed to the teachings of Buddha. The details of Buddha's life are mentioned in many early Buddhist texts but are inconsistent, his social background and life details are difficult to prove, the precise dates uncertain.
 
-The evidence of the early texts suggests that he was born as Siddhartha Gautama in Kapilavatthu, a town in the plains region of modern Nepal-India border, and that he spent his life in what is now modern
-[Bihar](Bihar "wikilink") and [Uttar Pradesh](Uttar_Pradesh "wikilink").
-Some hagiographic legends state that his father was a king named
-Suddhodana, his mother queen Maya, and he was born in Lumbini
-gardens.[6](#6) However, scholars such as Richard Gombrich consider this a
-dubious claim because a combination of evidence suggests he was born in
-the *Shakyas* community – one that later gave him the title
-*Shakyamuni*, and the *Shakya* community was governed by a small
-oligarchy or republic-like council where there were no ranks but where
-seniority mattered instead. Some of the stories about Buddha, his life,
-his teachings, and claims about the society he grew up in may have been
-invented and interpolated at a later time into the Buddhist texts.[7](#7)
+The evidence of the early texts suggests that he was born as Siddhartha Gautama in Kapilavatthu, a town in the plains region of modern Nepal-India border, and that he spent his life in what is now modern [Bihar](Bihar "wikilink") and [Uttar Pradesh](Uttar_Pradesh "wikilink"). Some hagiographic legends state that his father was a king named Suddhodana, his mother queen Maya, and he was born in Lumbini gardens.<sup>[\[6\]](#6)</sup> However, scholars such as Richard Gombrich consider this a dubious claim because a combination of evidence suggests he was born in the *Shakyas* community – one that later gave him the title *Shakyamuni*, and the *Shakya* community was governed by a small oligarchy or republic-like council where there were no ranks but where seniority mattered instead. Some of the stories about Buddha, his life,
+his teachings, and claims about the society he grew up in may have been invented and interpolated at a later time into the Buddhist texts.<sup>[\[7\]](#7)</sup>
 
-Early Buddhist canonical texts and early biographies of Buddha state
-that Gautama studied under [Vedic](Vedas "wikilink") teachers, such as
-Alara Kalama (Sanskrit: Arada Kalama) and Uddaka Ramaputta (Sanskrit:
-Udraka Ramaputra), learning meditation and ancient philosophies,
-particularly the concept of "nothingness, emptiness" from former, and
-"what is neither seen nor unseen" from latter.[8](#8)[9](#9)
+Early Buddhist canonical texts and early biographies of Buddha state that Gautama studied under [Vedic](Vedas "wikilink") teachers, such as Alara Kalama (Sanskrit: Arada Kalama) and Uddaka Ramaputta (Sanskrit: Udraka Ramaputra), learning meditation and ancient philosophies, particularly the concept of "nothingness, emptiness" from former, and "what is neither seen nor unseen" from latter.<sup>[\[8\]](#8)[\[9\]](#9)</sup>
 
-Buddha was moved by the innate suffering of humanity. He meditated on
-this alone for an extended period of time, in various ways including
-[asceticism], on the nature of suffering and
-means to overcome suffering. He famously sat in
-[meditation] under a *[Ficus
-religiosa]* tree now called the [Bodhi
-Tree] in the town of [Bodh
-Gaya](Bodh_Gaya "wikilink") in Gangetic plains region of South Asia. He
-reached [enlightenment](Bodhi "wikilink"), discovering what Buddhists
-call the [Middle Way](Middle_Way "wikilink") (Skt. *madhyama-pratipad*),
-a path of spiritual practice to end suffering
-(*[dukkha](dukkha "wikilink")*) from rebirths in
-[Sa?sara](Sa?sara "wikilink").[10](#10) As an [enlightened
-being](Buddhahood#Samyaksambuddha "wikilink") (Skt. **), he attracted
-followers and founded a *[Sangha](Sangha_(Buddhism) "wikilink")*
-(monastic order). Now, as the Buddha, he spent the rest of his life
-teaching the [Dharma](Dharma "wikilink") he had discovered, and died at
-the age of 80 in [Kushinagar](Kushinagar "wikilink"), India.
+Buddha was moved by the innate suffering of humanity. He meditated on this alone for an extended period of time, in various ways including [asceticism], on the nature of suffering and means to overcome suffering. He famously sat in
+[meditation] under a *[Ficus religiosa]* tree now called the [Bodhi Tree] in the town of [Bodh Gaya](Bodh_Gaya "wikilink") in Gangetic plains region of South Asia. He reached [enlightenment](Bodhi "wikilink"), discovering what Buddhists
+call the [Middle Way](Middle_Way "wikilink") (Skt. *madhyama-pratipad*), a path of spiritual practice to end suffering
+(*[dukkha](dukkha "wikilink")*) from rebirths in [Sa?sara](Sa?sara "wikilink").<sup>[\[10\]](#10)</sup> As an [enlightened
+being](Buddhahood#Samyaksambuddha "wikilink") (Skt. **), he attracted followers and founded a *[Sangha](Sangha_(Buddhism) "wikilink")* (monastic order). Now, as the Buddha, he spent the rest of his life teaching the [Dharma](Dharma "wikilink") he had discovered, and died at the age of 80 in [Kushinagar](Kushinagar "wikilink"), India.
 
-Buddha's teachings were propagated by his followers, which in the last
-centuries of the 1st millennium BCE became over 18 Buddhist sub-schools
-of thought, each with its own [basket of texts](Tripi?aka "wikilink")
-containing different interpretations and authentic teachings of the
-Buddha;[11](#11)[12](#12) these over time evolved into many traditions of which
-the more well known and widespread in the modern era are
-[Theravada](Theravada "wikilink"), [Mahayana](Mahayana "wikilink") and
-[Vajrayana](Vajrayana "wikilink") Buddhism.[13](#13)
+Buddha's teachings were propagated by his followers, which in the last centuries of the 1st millennium BCE became over 18 Buddhist sub-schools of thought, each with its own [basket of texts](Tripi?aka "wikilink") containing different interpretations and authentic teachings of the Buddha;<sup>[\[11\]](#11)[\[12\]](#12)</sup> these over time evolved into many traditions of which the more well known and widespread in the modern era are [Theravada](Theravada "wikilink"), [Mahayana](Mahayana "wikilink") and [Vajrayana](Vajrayana "wikilink") Buddhism. <sup>[\[13\]](#13)</sup>
 
 Reference
 ------------------
